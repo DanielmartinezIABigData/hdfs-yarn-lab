@@ -3,3 +3,7 @@ namenode/
 datanode/
 *.env
 *.swp
+
+U1P3_*
+el_quijote.txt
+respuestas_*.txt
