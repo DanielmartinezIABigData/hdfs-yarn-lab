@@ -7,3 +7,5 @@ Despliegue de un clúster Hadoop (HDFS + YARN) mediante Docker Compose.
 - Parar: `docker compose down`
 
 Fecha de entrega: 15/12/2026
+
+Fecha de entrega: 15/12/2026
